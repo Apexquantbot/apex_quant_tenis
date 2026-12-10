@@ -1,7 +1,7 @@
 {
   "version_bot": "1.4",
-  "ultima_actualizacion": "23:45",
-  "ultima_actualizacion_utc": "2026-12-10T22:45:38Z",
+  "ultima_actualizacion": "00:01",
+  "ultima_actualizacion_utc": "2026-12-10T23:01:12Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W50",
   "lunes_semana": "2026-12-07",
@@ -37,7 +37,7 @@
       "hora_utc": "2026-12-09T13:10Z",
       "utcDate": "2026-12-09T13:10Z",
       "timestamp_ms": 1796821800000,
-      "minutos_restantes": -2016,
+      "minutos_restantes": -2031,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "2-4 2-4 4-1 4-3 4-3",
@@ -123,7 +123,7 @@
       "hora_utc": "2026-12-09T15:45Z",
       "utcDate": "2026-12-09T15:45Z",
       "timestamp_ms": 1796831100000,
-      "minutos_restantes": -1861,
+      "minutos_restantes": -1876,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "1-4 1-4 1-4",
@@ -201,7 +201,7 @@
       "hora_utc": "2026-12-09T18:35Z",
       "utcDate": "2026-12-09T18:35Z",
       "timestamp_ms": 1796841300000,
-      "minutos_restantes": -1691,
+      "minutos_restantes": -1706,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-2 2-4 2-4 3-4",
@@ -301,7 +301,7 @@
       "hora_utc": "2026-12-09T20:40Z",
       "utcDate": "2026-12-09T20:40Z",
       "timestamp_ms": 1796848800000,
-      "minutos_restantes": -1566,
+      "minutos_restantes": -1581,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-1 4-2 4-2",
@@ -397,7 +397,7 @@
       "hora_utc": "2026-12-10T13:05Z",
       "utcDate": "2026-12-10T13:05Z",
       "timestamp_ms": 1796907900000,
-      "minutos_restantes": -581,
+      "minutos_restantes": -596,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-3 4-2 4-1",
@@ -475,7 +475,7 @@
       "hora_utc": "2026-12-10T14:35Z",
       "utcDate": "2026-12-10T14:35Z",
       "timestamp_ms": 1796913300000,
-      "minutos_restantes": -491,
+      "minutos_restantes": -506,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "0-4 1-4 2-4",
@@ -553,7 +553,7 @@
       "hora_utc": "2026-12-10T18:35Z",
       "utcDate": "2026-12-10T18:35Z",
       "timestamp_ms": 1796927700000,
-      "minutos_restantes": -251,
+      "minutos_restantes": -266,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "3-4 3-4 4-2 1-4",
@@ -653,7 +653,7 @@
       "hora_utc": "2026-12-10T20:40Z",
       "utcDate": "2026-12-10T20:40Z",
       "timestamp_ms": 1796935200000,
-      "minutos_restantes": -126,
+      "minutos_restantes": -141,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-1 4-2 4-3",
@@ -749,7 +749,7 @@
       "hora_utc": "2026-12-11T13:00Z",
       "utcDate": "2026-12-11T13:00Z",
       "timestamp_ms": 1796994000000,
-      "minutos_restantes": 854,
+      "minutos_restantes": 839,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -814,7 +814,7 @@
       "hora_utc": "2026-12-11T14:30Z",
       "utcDate": "2026-12-11T14:30Z",
       "timestamp_ms": 1796999400000,
-      "minutos_restantes": 944,
+      "minutos_restantes": 929,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -894,7 +894,7 @@
       "hora_utc": "2026-12-11T18:30Z",
       "utcDate": "2026-12-11T18:30Z",
       "timestamp_ms": 1797013800000,
-      "minutos_restantes": 1184,
+      "minutos_restantes": 1169,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -974,7 +974,7 @@
       "hora_utc": "2026-12-11T20:00Z",
       "utcDate": "2026-12-11T20:00Z",
       "timestamp_ms": 1797019200000,
-      "minutos_restantes": 1274,
+      "minutos_restantes": 1259,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1039,14 +1039,14 @@
   "creditos_odds_restantes": 500.0,
   "api_cuotas_estado": "ok",
   "creditos_dia": {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "restante_inicio": 500.0
   },
   "telegram_ok": true,
   "diagnostico": {
     "perfil_mercados": null,
     "fuentes": {
-      "espn_ok": 10,
+      "espn_ok": 12,
       "espn_error": 0,
       "por_tour": {
         "ATP": 12,
@@ -1054,12 +1054,6 @@
       },
       "sackmann": {},
       "muestras": [
-        {
-          "o": "atp",
-          "d": "20261208",
-          "st": 200,
-          "ev": 0
-        },
         {
           "o": "atp",
           "d": "20261209",
@@ -1085,8 +1079,14 @@
           "ev": 0
         },
         {
+          "o": "atp",
+          "d": "20261213",
+          "st": 200,
+          "ev": 0
+        },
+        {
           "o": "wta",
-          "d": "20261208",
+          "d": "20261209",
           "st": 200,
           "ev": 0
         }
@@ -1097,7 +1097,7 @@
       "intentos_semilla": 3,
       "semilla": "hecha",
       "inicio_espn": "2025-11-16",
-      "cursor_espn": "2026-12-10"
+      "cursor_espn": "2026-12-11"
     },
     "torneos_cuotas": {
       "ATP": [],
