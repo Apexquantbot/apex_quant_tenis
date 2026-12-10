@@ -1,7 +1,7 @@
 {
   "version_bot": "1.4",
-  "ultima_actualizacion": "16:31",
-  "ultima_actualizacion_utc": "2026-12-10T15:31:01Z",
+  "ultima_actualizacion": "16:45",
+  "ultima_actualizacion_utc": "2026-12-10T15:45:42Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W50",
   "lunes_semana": "2026-12-07",
@@ -37,7 +37,7 @@
       "hora_utc": "2026-12-09T13:10Z",
       "utcDate": "2026-12-09T13:10Z",
       "timestamp_ms": 1796821800000,
-      "minutos_restantes": -1581,
+      "minutos_restantes": -1596,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "2-4 2-4 4-1 4-3 4-3",
@@ -96,10 +96,10 @@
       "telegram_enviado": false,
       "acertado": null,
       "form_info": {
-        "racha_local": "L-W-L-L-W",
+        "racha_local": "W-L-L-W-L",
         "racha_visitante": "L-L-L-L",
         "tendencia": "⚖️ Ligera ventaja de forma: Moise Kouame",
-        "resumen": "Moise Kouame: L-W-L-L-W (2V) vs Pierluigi Basile: L-L-L-L (0V)",
+        "resumen": "Moise Kouame: W-L-L-W-L (2V) vs Pierluigi Basile: L-L-L-L (0V)",
         "real": true
       },
       "prevision": null
@@ -123,7 +123,7 @@
       "hora_utc": "2026-12-09T15:45Z",
       "utcDate": "2026-12-09T15:45Z",
       "timestamp_ms": 1796831100000,
-      "minutos_restantes": -1426,
+      "minutos_restantes": -1441,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "1-4 1-4 1-4",
@@ -175,10 +175,10 @@
       "acertado": null,
       "form_info": {
         "racha_local": "W-W-L-L-W",
-        "racha_visitante": "L-W",
-        "tendencia": "",
-        "resumen": "Sin datos de forma suficientes",
-        "real": false
+        "racha_visitante": "L-W-W",
+        "tendencia": "⚖️ Ligera ventaja de forma: Rei Sakamoto",
+        "resumen": "Rei Sakamoto: W-W-L-L-W (3V) vs Jan Kumstat: L-W-W (2V)",
+        "real": true
       },
       "prevision": null
     },
@@ -201,7 +201,7 @@
       "hora_utc": "2026-12-09T18:35Z",
       "utcDate": "2026-12-09T18:35Z",
       "timestamp_ms": 1796841300000,
-      "minutos_restantes": -1256,
+      "minutos_restantes": -1271,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-2 2-4 2-4 3-4",
@@ -301,7 +301,7 @@
       "hora_utc": "2026-12-09T20:40Z",
       "utcDate": "2026-12-09T20:40Z",
       "timestamp_ms": 1796848800000,
-      "minutos_restantes": -1131,
+      "minutos_restantes": -1146,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-1 4-2 4-2",
@@ -397,7 +397,7 @@
       "hora_utc": "2026-12-10T13:05Z",
       "utcDate": "2026-12-10T13:05Z",
       "timestamp_ms": 1796907900000,
-      "minutos_restantes": -146,
+      "minutos_restantes": -161,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-3 4-2 4-1",
@@ -475,10 +475,10 @@
       "hora_utc": "2026-12-10T14:35Z",
       "utcDate": "2026-12-10T14:35Z",
       "timestamp_ms": 1796913300000,
-      "minutos_restantes": -56,
-      "estado": "IN_PLAY",
-      "minuto_juego": "3rd",
-      "marcador": "0-4 1-4 2-3",
+      "minutos_restantes": -71,
+      "estado": "FINISHED",
+      "minuto_juego": null,
+      "marcador": "0-4 1-4 2-4",
       "goles_local": 0,
       "goles_visitante": 3,
       "sets": [
@@ -492,11 +492,11 @@
         ],
         [
           2,
-          3
+          4
         ]
       ],
       "retirada": false,
-      "ganador": null,
+      "ganador": 2,
       "mercado": null,
       "tipo_mercado": null,
       "categoria_visual": null,
@@ -526,11 +526,11 @@
       "telegram_enviado": false,
       "acertado": null,
       "form_info": {
-        "racha_local": "L-W-L-L-W",
-        "racha_visitante": "L-W",
-        "tendencia": "",
-        "resumen": "Sin datos de forma suficientes",
-        "real": false
+        "racha_local": "W-L-L-W-L",
+        "racha_visitante": "L-W-W",
+        "tendencia": "⚖️ Forma equilibrada",
+        "resumen": "Moise Kouame: W-L-L-W-L (2V) vs Jan Kumstat: L-W-W (2V)",
+        "real": true
       },
       "prevision": null
     },
@@ -553,7 +553,7 @@
       "hora_utc": "2026-12-10T18:30Z",
       "utcDate": "2026-12-10T18:30Z",
       "timestamp_ms": 1796927400000,
-      "minutos_restantes": 179,
+      "minutos_restantes": 164,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -633,7 +633,7 @@
       "hora_utc": "2026-12-10T20:00Z",
       "utcDate": "2026-12-10T20:00Z",
       "timestamp_ms": 1796932800000,
-      "minutos_restantes": 269,
+      "minutos_restantes": 254,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -713,7 +713,7 @@
       "hora_utc": "2026-12-11T05:00Z",
       "utcDate": "2026-12-11T05:00Z",
       "timestamp_ms": 1796965200000,
-      "minutos_restantes": 809,
+      "minutos_restantes": 794,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -793,7 +793,7 @@
       "hora_utc": "2026-12-11T05:00Z",
       "utcDate": "2026-12-11T05:00Z",
       "timestamp_ms": 1796965200000,
-      "minutos_restantes": 809,
+      "minutos_restantes": 794,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -873,7 +873,7 @@
       "hora_utc": "2026-12-11T05:00Z",
       "utcDate": "2026-12-11T05:00Z",
       "timestamp_ms": 1796965200000,
-      "minutos_restantes": 809,
+      "minutos_restantes": 794,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -911,26 +911,26 @@
       "telegram_enviado": false,
       "acertado": null,
       "form_info": {
-        "racha_local": "L-W-L-L-W",
+        "racha_local": "W-L-L-W-L",
         "racha_visitante": "W-W-L-L-W",
         "tendencia": "⚖️ Ligera ventaja de forma: Rei Sakamoto",
-        "resumen": "Moise Kouame: L-W-L-L-W (2V) vs Rei Sakamoto: W-W-L-L-W (3V)",
+        "resumen": "Moise Kouame: W-L-L-W-L (2V) vs Rei Sakamoto: W-W-L-L-W (3V)",
         "real": true
       },
       "prevision": {
-        "prob_local": 24.9,
-        "prob_visitante": 75.1,
-        "juegos": 24.6,
-        "dif_juegos": -2.5,
-        "elo_local": 1466,
+        "prob_local": 20.9,
+        "prob_visitante": 79.1,
+        "juegos": 24.2,
+        "dif_juegos": -2.9,
+        "elo_local": 1435,
         "elo_visitante": 1656,
-        "saque_local": 60.3,
-        "saque_visitante": 65.7,
-        "set_local": 55.0,
-        "set_visitante": 89.6,
+        "saque_local": 59.9,
+        "saque_visitante": 66.1,
+        "set_local": 50.3,
+        "set_visitante": 91.4,
         "sets": {
-          "2": 55.4,
-          "3": 44.6
+          "2": 58.3,
+          "3": 41.7
         }
       }
     },
@@ -953,7 +953,7 @@
       "hora_utc": "2026-12-11T05:00Z",
       "utcDate": "2026-12-11T05:00Z",
       "timestamp_ms": 1796965200000,
-      "minutos_restantes": 809,
+      "minutos_restantes": 794,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -991,11 +991,11 @@
       "telegram_enviado": false,
       "acertado": null,
       "form_info": {
-        "racha_local": "L-W",
+        "racha_local": "L-W-W",
         "racha_visitante": "L-L-L-L",
-        "tendencia": "",
-        "resumen": "Sin datos de forma suficientes",
-        "real": false
+        "tendencia": "⚖️ Ligera ventaja de forma: Jan Kumstat",
+        "resumen": "Jan Kumstat: L-W-W (2V) vs Pierluigi Basile: L-L-L-L (0V)",
+        "real": true
       },
       "prevision": null
     }
