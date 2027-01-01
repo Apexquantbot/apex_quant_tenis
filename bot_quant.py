@@ -13,7 +13,7 @@ import requests
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
-VERSION = "1.4"
+VERSION = "1.5"
 
 # ==============================================================================
 # APEX QUANT TENIS
@@ -87,12 +87,15 @@ MODELO_SOLO_ACTIVO = os.getenv("MODELO_SOLO_ACTIVO", "1") == "1"
 MODELO_SOLO_PROB_MIN = float(os.getenv("MODELO_SOLO_PROB_MIN", "0.70"))
 MODELO_SOLO_MARGEN = 1.05
 MODELO_SOLO_MAX_DIA = int(os.getenv("MODELO_SOLO_MAX_DIA", "6"))   # tope de alertas solo-modelo por día (no saturar el canal)
-MODELO_SOLO_CUOTA_MIN = float(os.getenv("MODELO_SOLO_CUOTA_MIN", "1.25"))   # no proponer picks con cuota mínima ridícula
+MODELO_SOLO_CUOTA_MIN = float(os.getenv("MODELO_SOLO_CUOTA_MIN", "1.35"))   # ene-2027: por debajo de 1,30 se perdía un 17 %;   # no proponer picks con cuota mínima ridícula
 
 STATS_PESO_MERCADO = float(os.getenv("STATS_PESO_MERCADO", "0.65"))
 STATS_OBLIGATORIAS = os.getenv("STATS_OBLIGATORIAS", "1") == "1"
 STATS_MIN_PARTIDOS = int(os.getenv("STATS_MIN_PARTIDOS", "8"))
 N_SIMULACIONES = int(os.getenv("N_SIMULACIONES", "10000"))
+# ene-2027: el Elo era demasiado optimista (decía 82 % y se acertaba el 73 %): se acercan las probabilidades al 50 %
+ELO_ENCOGIMIENTO = float(os.getenv("ELO_ENCOGIMIENTO", "0.8"))
+GANADOR_ATP_SOLO_MODELO = os.getenv("GANADOR_ATP_SOLO_MODELO", "0") == "1"   # ene-2027: ganador ATP solo modelo, pausado
 
 ODDS_ESTADO = {"restantes": None, "consultas": 0}
 
@@ -840,7 +843,7 @@ def calcular_modelo(m, elo, cache):
         return None
     sup = m.get("superficie") or "Hard"
     ra, rb = rating(a, sup), rating(b, sup)
-    p = prob_elo(ra, rb)
+    p = 0.5 + ELO_ENCOGIMIENTO * (prob_elo(ra, rb) - 0.5)
     base = TOURS[m["tour"]]["saque_base"] + AJUSTE_SUPERFICIE.get(sup, 0.0)
     pa, pb = calibrar_saque(p, base, m.get("bo", 3))
     M = simular(pa, pb, m.get("bo", 3), N_SIMULACIONES, f"{m['id']}|{round(ra)}|{round(rb)}")
@@ -1094,6 +1097,8 @@ def analizar_solo_modelo(m, modelo, motivo):
     validos = []
     for spec, p in candidatos_modelo(modelo, m.get("bo", 3)):
         if spec["t"] not in MERCADOS_ACTIVOS or p < MODELO_SOLO_PROB_MIN:
+            continue
+        if spec["t"] == "ML" and m.get("tour") == "ATP" and not GANADOR_ATP_SOLO_MODELO:
             continue
         cuota = round(MODELO_SOLO_MARGEN / p, 2)
         if cuota < MODELO_SOLO_CUOTA_MIN:
