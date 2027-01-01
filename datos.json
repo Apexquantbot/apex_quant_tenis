@@ -1,7 +1,7 @@
 {
-  "version_bot": "1.4",
-  "ultima_actualizacion": "23:30",
-  "ultima_actualizacion_utc": "2027-01-01T22:30:54Z",
+  "version_bot": "1.5",
+  "ultima_actualizacion": "23:40",
+  "ultima_actualizacion_utc": "2027-01-01T22:40:17Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W53",
   "lunes_semana": "2026-12-28",
@@ -37,7 +37,7 @@
       "hora_utc": "2027-01-01T00:05Z",
       "utcDate": "2027-01-01T00:05Z",
       "timestamp_ms": 1798761900000,
-      "minutos_restantes": -1346,
+      "minutos_restantes": -1355,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "6-1 6-3",
@@ -129,7 +129,7 @@
       "hora_utc": "2027-01-01T00:05Z",
       "utcDate": "2027-01-01T00:05Z",
       "timestamp_ms": 1798761900000,
-      "minutos_restantes": -1346,
+      "minutos_restantes": -1355,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "7-5 6-1",
@@ -218,7 +218,7 @@
       "hora_utc": "2027-01-01T00:05Z",
       "utcDate": "2027-01-01T00:05Z",
       "timestamp_ms": 1798761900000,
-      "minutos_restantes": -1346,
+      "minutos_restantes": -1355,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "7-6 2-6 2-6",
@@ -296,7 +296,7 @@
       "hora_utc": "2027-01-01T00:10Z",
       "utcDate": "2027-01-01T00:10Z",
       "timestamp_ms": 1798762200000,
-      "minutos_restantes": -1341,
+      "minutos_restantes": -1350,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-6 4-6",
@@ -370,7 +370,7 @@
       "hora_utc": "2027-01-01T01:40Z",
       "utcDate": "2027-01-01T01:40Z",
       "timestamp_ms": 1798767600000,
-      "minutos_restantes": -1251,
+      "minutos_restantes": -1260,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "2-6 0-6",
@@ -444,7 +444,7 @@
       "hora_utc": "2027-01-01T01:55Z",
       "utcDate": "2027-01-01T01:55Z",
       "timestamp_ms": 1798768500000,
-      "minutos_restantes": -1236,
+      "minutos_restantes": -1245,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "3-6 6-7",
@@ -536,7 +536,7 @@
       "hora_utc": "2027-01-01T02:10Z",
       "utcDate": "2027-01-01T02:10Z",
       "timestamp_ms": 1798769400000,
-      "minutos_restantes": -1221,
+      "minutos_restantes": -1230,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "6-7 2-6",
@@ -628,7 +628,7 @@
       "hora_utc": "2027-01-01T02:50Z",
       "utcDate": "2027-01-01T02:50Z",
       "timestamp_ms": 1798771800000,
-      "minutos_restantes": -1181,
+      "minutos_restantes": -1190,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "6-3 6-3",
@@ -720,7 +720,7 @@
       "hora_utc": "2027-01-01T03:05Z",
       "utcDate": "2027-01-01T03:05Z",
       "timestamp_ms": 1798772700000,
-      "minutos_restantes": -1166,
+      "minutos_restantes": -1175,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "4-6 1-6",
@@ -794,7 +794,7 @@
       "hora_utc": "2027-01-01T03:40Z",
       "utcDate": "2027-01-01T03:40Z",
       "timestamp_ms": 1798774800000,
-      "minutos_restantes": -1131,
+      "minutos_restantes": -1140,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "1-6 6-7",
@@ -868,7 +868,7 @@
       "hora_utc": "2027-01-01T04:05Z",
       "utcDate": "2027-01-01T04:05Z",
       "timestamp_ms": 1798776300000,
-      "minutos_restantes": -1106,
+      "minutos_restantes": -1115,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "7-6 7-6",
@@ -957,7 +957,7 @@
       "hora_utc": "2027-01-01T04:20Z",
       "utcDate": "2027-01-01T04:20Z",
       "timestamp_ms": 1798777200000,
-      "minutos_restantes": -1091,
+      "minutos_restantes": -1100,
       "estado": "FINISHED",
       "minuto_juego": null,
       "marcador": "6-4 6-4",
@@ -1049,7 +1049,7 @@
       "hora_utc": "2027-01-02T00:00Z",
       "utcDate": "2027-01-02T00:00Z",
       "timestamp_ms": 1798848000000,
-      "minutos_restantes": 89,
+      "minutos_restantes": 80,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1114,7 +1114,7 @@
       "hora_utc": "2027-01-02T00:00Z",
       "utcDate": "2027-01-02T00:00Z",
       "timestamp_ms": 1798848000000,
-      "minutos_restantes": 89,
+      "minutos_restantes": 80,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1159,19 +1159,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 85.6,
-        "prob_visitante": 14.4,
-        "juegos": 22.4,
-        "dif_juegos": 4.2,
+        "prob_local": 78.2,
+        "prob_visitante": 21.8,
+        "juegos": 23.2,
+        "dif_juegos": 3.3,
         "elo_local": 1764,
         "elo_visitante": 1458,
-        "saque_local": 59.5,
-        "saque_visitante": 51.5,
-        "set_local": 94.3,
-        "set_visitante": 42.8,
+        "saque_local": 58.4,
+        "saque_visitante": 52.6,
+        "set_local": 91.2,
+        "set_visitante": 51.5,
         "sets": {
-          "2": 62.9,
-          "3": 37.1
+          "2": 57.3,
+          "3": 42.7
         }
       }
     },
@@ -1194,7 +1194,7 @@
       "hora_utc": "2027-01-02T01:30Z",
       "utcDate": "2027-01-02T01:30Z",
       "timestamp_ms": 1798853400000,
-      "minutos_restantes": 179,
+      "minutos_restantes": 170,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1239,19 +1239,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 57.2,
-        "prob_visitante": 42.8,
+        "prob_local": 55.6,
+        "prob_visitante": 44.4,
         "juegos": 24.4,
-        "dif_juegos": 0.8,
+        "dif_juegos": 0.6,
         "elo_local": 1635,
         "elo_visitante": 1583,
-        "saque_local": 56.2,
-        "saque_visitante": 54.8,
-        "set_local": 79.7,
-        "set_visitante": 70.3,
+        "saque_local": 56.1,
+        "saque_visitante": 54.9,
+        "set_local": 78.5,
+        "set_visitante": 71.4,
         "sets": {
-          "2": 50.0,
-          "3": 50.0
+          "2": 50.2,
+          "3": 49.8
         }
       }
     },
@@ -1274,7 +1274,7 @@
       "hora_utc": "2027-01-02T01:30Z",
       "utcDate": "2027-01-02T01:30Z",
       "timestamp_ms": 1798853400000,
-      "minutos_restantes": 179,
+      "minutos_restantes": 170,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1339,7 +1339,7 @@
       "hora_utc": "2027-01-02T03:00Z",
       "utcDate": "2027-01-02T03:00Z",
       "timestamp_ms": 1798858800000,
-      "minutos_restantes": 269,
+      "minutos_restantes": 260,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1384,19 +1384,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 65.0,
-        "prob_visitante": 35.0,
-        "juegos": 24.0,
-        "dif_juegos": 1.7,
+        "prob_local": 61.9,
+        "prob_visitante": 38.1,
+        "juegos": 24.2,
+        "dif_juegos": 1.3,
         "elo_local": 1744,
         "elo_visitante": 1636,
-        "saque_local": 57.0,
-        "saque_visitante": 54.0,
-        "set_local": 84.0,
-        "set_visitante": 63.6,
+        "saque_local": 56.6,
+        "saque_visitante": 54.4,
+        "set_local": 82.3,
+        "set_visitante": 66.3,
         "sets": {
-          "2": 52.4,
-          "3": 47.6
+          "2": 51.4,
+          "3": 48.6
         }
       }
     },
@@ -1419,7 +1419,7 @@
       "hora_utc": "2027-01-02T03:00Z",
       "utcDate": "2027-01-02T03:00Z",
       "timestamp_ms": 1798858800000,
-      "minutos_restantes": 269,
+      "minutos_restantes": 260,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1464,19 +1464,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 56.2,
-        "prob_visitante": 43.8,
-        "juegos": 24.3,
-        "dif_juegos": 0.7,
+        "prob_local": 54.4,
+        "prob_visitante": 45.6,
+        "juegos": 24.4,
+        "dif_juegos": 0.5,
         "elo_local": 1638,
         "elo_visitante": 1590,
-        "saque_local": 56.1,
-        "saque_visitante": 54.9,
-        "set_local": 78.9,
-        "set_visitante": 70.8,
+        "saque_local": 56.0,
+        "saque_visitante": 55.0,
+        "set_local": 78.0,
+        "set_visitante": 72.3,
         "sets": {
-          "2": 50.3,
-          "3": 49.7
+          "2": 49.8,
+          "3": 50.2
         }
       }
     },
@@ -1499,7 +1499,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1564,7 +1564,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1609,19 +1609,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 71.1,
-        "prob_visitante": 28.9,
-        "juegos": 23.8,
-        "dif_juegos": 2.3,
+        "prob_local": 67.4,
+        "prob_visitante": 32.6,
+        "juegos": 24.1,
+        "dif_juegos": 1.9,
         "elo_local": 1753,
         "elo_visitante": 1599,
-        "saque_local": 57.6,
-        "saque_visitante": 53.4,
-        "set_local": 87.2,
-        "set_visitante": 58.7,
+        "saque_local": 57.1,
+        "saque_visitante": 53.9,
+        "set_local": 85.4,
+        "set_visitante": 63.0,
         "sets": {
-          "2": 54.1,
-          "3": 45.9
+          "2": 51.6,
+          "3": 48.4
         }
       }
     },
@@ -1644,7 +1644,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1709,7 +1709,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1754,19 +1754,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 75.2,
-        "prob_visitante": 24.8,
-        "juegos": 23.5,
-        "dif_juegos": 2.9,
+        "prob_local": 70.6,
+        "prob_visitante": 29.4,
+        "juegos": 23.9,
+        "dif_juegos": 2.3,
         "elo_local": 1798,
         "elo_visitante": 1604,
-        "saque_local": 58.1,
-        "saque_visitante": 52.9,
-        "set_local": 89.5,
-        "set_visitante": 54.8,
+        "saque_local": 57.5,
+        "saque_visitante": 53.5,
+        "set_local": 87.4,
+        "set_visitante": 59.8,
         "sets": {
-          "2": 55.8,
-          "3": 44.2
+          "2": 52.9,
+          "3": 47.1
         }
       }
     },
@@ -1789,7 +1789,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1854,7 +1854,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1899,19 +1899,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 58.6,
-        "prob_visitante": 41.4,
+        "prob_local": 57.2,
+        "prob_visitante": 42.8,
         "juegos": 24.4,
-        "dif_juegos": 1.0,
+        "dif_juegos": 0.8,
         "elo_local": 1689,
         "elo_visitante": 1622,
-        "saque_local": 56.4,
-        "saque_visitante": 54.6,
-        "set_local": 81.4,
-        "set_visitante": 68.7,
+        "saque_local": 56.2,
+        "saque_visitante": 54.8,
+        "set_local": 79.7,
+        "set_visitante": 70.5,
         "sets": {
-          "2": 49.9,
-          "3": 50.1
+          "2": 49.7,
+          "3": 50.3
         }
       }
     },
@@ -1934,7 +1934,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -1979,19 +1979,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 31.4,
-        "prob_visitante": 68.6,
-        "juegos": 23.9,
-        "dif_juegos": -2.1,
+        "prob_local": 35.2,
+        "prob_visitante": 64.8,
+        "juegos": 24.1,
+        "dif_juegos": -1.6,
         "elo_local": 1558,
         "elo_visitante": 1692,
-        "saque_local": 53.7,
-        "saque_visitante": 57.3,
-        "set_local": 60.7,
-        "set_visitante": 86.1,
+        "saque_local": 54.1,
+        "saque_visitante": 56.9,
+        "set_local": 64.3,
+        "set_visitante": 83.8,
         "sets": {
-          "2": 53.2,
-          "3": 46.8
+          "2": 51.9,
+          "3": 48.1
         }
       }
     },
@@ -2014,7 +2014,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2059,19 +2059,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 40.6,
-        "prob_visitante": 59.4,
+        "prob_local": 42.7,
+        "prob_visitante": 57.3,
         "juegos": 24.3,
-        "dif_juegos": -1.0,
+        "dif_juegos": -0.8,
         "elo_local": 1546,
         "elo_visitante": 1607,
-        "saque_local": 54.7,
-        "saque_visitante": 56.3,
-        "set_local": 68.1,
-        "set_visitante": 80.6,
+        "saque_local": 54.8,
+        "saque_visitante": 56.2,
+        "set_local": 69.4,
+        "set_visitante": 79.6,
         "sets": {
-          "2": 51.3,
-          "3": 48.7
+          "2": 50.9,
+          "3": 49.0
         }
       }
     },
@@ -2094,7 +2094,7 @@
       "hora_utc": "2027-01-02T00:00Z",
       "utcDate": "2027-01-02T00:00Z",
       "timestamp_ms": 1798848000000,
-      "minutos_restantes": 89,
+      "minutos_restantes": 80,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2142,19 +2142,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 75.5,
-        "prob_visitante": 24.5,
-        "juegos": 24.3,
-        "dif_juegos": 2.6,
+        "prob_local": 70.3,
+        "prob_visitante": 29.7,
+        "juegos": 24.8,
+        "dif_juegos": 2.0,
         "elo_local": 1650,
         "elo_visitante": 1457,
-        "saque_local": 65.7,
-        "saque_visitante": 60.3,
-        "set_local": 89.1,
-        "set_visitante": 53.3,
+        "saque_local": 65.1,
+        "saque_visitante": 60.9,
+        "set_local": 87.2,
+        "set_visitante": 58.9,
         "sets": {
-          "2": 57.6,
-          "3": 42.4
+          "2": 53.9,
+          "3": 46.1
         }
       }
     },
@@ -2177,7 +2177,7 @@
       "hora_utc": "2027-01-02T00:00Z",
       "utcDate": "2027-01-02T00:00Z",
       "timestamp_ms": 1798848000000,
-      "minutos_restantes": 89,
+      "minutos_restantes": 80,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2242,7 +2242,7 @@
       "hora_utc": "2027-01-02T00:00Z",
       "utcDate": "2027-01-02T00:00Z",
       "timestamp_ms": 1798848000000,
-      "minutos_restantes": 89,
+      "minutos_restantes": 80,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2287,19 +2287,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 67.4,
-        "prob_visitante": 32.6,
-        "juegos": 25.1,
-        "dif_juegos": 1.8,
+        "prob_local": 64.3,
+        "prob_visitante": 35.7,
+        "juegos": 25.2,
+        "dif_juegos": 1.4,
         "elo_local": 1571,
         "elo_visitante": 1445,
-        "saque_local": 64.8,
-        "saque_visitante": 61.2,
-        "set_local": 86.0,
-        "set_visitante": 62.1,
+        "saque_local": 64.4,
+        "saque_visitante": 61.6,
+        "set_local": 83.9,
+        "set_visitante": 64.1,
         "sets": {
-          "2": 51.9,
-          "3": 48.1
+          "2": 52.0,
+          "3": 48.0
         }
       }
     },
@@ -2322,7 +2322,7 @@
       "hora_utc": "2027-01-02T01:30Z",
       "utcDate": "2027-01-02T01:30Z",
       "timestamp_ms": 1798853400000,
-      "minutos_restantes": 179,
+      "minutos_restantes": 170,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2367,19 +2367,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 52.9,
-        "prob_visitante": 47.1,
-        "juegos": 25.4,
-        "dif_juegos": 0.3,
+        "prob_local": 52.4,
+        "prob_visitante": 47.6,
+        "juegos": 25.3,
+        "dif_juegos": 0.2,
         "elo_local": 1576,
         "elo_visitante": 1556,
-        "saque_local": 63.3,
-        "saque_visitante": 62.7,
-        "set_local": 77.0,
-        "set_visitante": 72.5,
+        "saque_local": 63.2,
+        "saque_visitante": 62.8,
+        "set_local": 76.7,
+        "set_visitante": 72.6,
         "sets": {
-          "2": 50.5,
-          "3": 49.5
+          "2": 50.7,
+          "3": 49.3
         }
       }
     },
@@ -2402,7 +2402,7 @@
       "hora_utc": "2027-01-02T01:30Z",
       "utcDate": "2027-01-02T01:30Z",
       "timestamp_ms": 1798853400000,
-      "minutos_restantes": 179,
+      "minutos_restantes": 170,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2447,19 +2447,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 54.3,
-        "prob_visitante": 45.7,
+        "prob_local": 53.4,
+        "prob_visitante": 46.6,
         "juegos": 25.4,
-        "dif_juegos": 0.4,
+        "dif_juegos": 0.3,
         "elo_local": 1498,
         "elo_visitante": 1469,
-        "saque_local": 63.4,
-        "saque_visitante": 62.6,
-        "set_local": 77.7,
-        "set_visitante": 71.5,
+        "saque_local": 63.3,
+        "saque_visitante": 62.7,
+        "set_local": 77.0,
+        "set_visitante": 72.1,
         "sets": {
-          "2": 50.8,
-          "3": 49.2
+          "2": 50.9,
+          "3": 49.1
         }
       }
     },
@@ -2482,7 +2482,7 @@
       "hora_utc": "2027-01-02T01:30Z",
       "utcDate": "2027-01-02T01:30Z",
       "timestamp_ms": 1798853400000,
-      "minutos_restantes": 179,
+      "minutos_restantes": 170,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2547,7 +2547,7 @@
       "hora_utc": "2027-01-02T03:00Z",
       "utcDate": "2027-01-02T03:00Z",
       "timestamp_ms": 1798858800000,
-      "minutos_restantes": 269,
+      "minutos_restantes": 260,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2592,19 +2592,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 27.4,
-        "prob_visitante": 72.6,
-        "juegos": 24.8,
-        "dif_juegos": -2.3,
+        "prob_local": 31.4,
+        "prob_visitante": 68.6,
+        "juegos": 25.0,
+        "dif_juegos": -1.8,
         "elo_local": 1488,
         "elo_visitante": 1657,
-        "saque_local": 60.6,
-        "saque_visitante": 65.4,
-        "set_local": 57.2,
-        "set_visitante": 88.2,
+        "saque_local": 61.1,
+        "saque_visitante": 64.9,
+        "set_local": 60.9,
+        "set_visitante": 85.8,
         "sets": {
-          "2": 54.6,
-          "3": 45.4
+          "2": 53.2,
+          "3": 46.8
         }
       }
     },
@@ -2627,7 +2627,7 @@
       "hora_utc": "2027-01-02T03:00Z",
       "utcDate": "2027-01-02T03:00Z",
       "timestamp_ms": 1798858800000,
-      "minutos_restantes": 269,
+      "minutos_restantes": 260,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2692,7 +2692,7 @@
       "hora_utc": "2027-01-02T04:30Z",
       "utcDate": "2027-01-02T04:30Z",
       "timestamp_ms": 1798864200000,
-      "minutos_restantes": 359,
+      "minutos_restantes": 350,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2737,19 +2737,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 67.7,
-        "prob_visitante": 32.3,
-        "juegos": 25.1,
-        "dif_juegos": 1.7,
+        "prob_local": 64.0,
+        "prob_visitante": 36.0,
+        "juegos": 25.3,
+        "dif_juegos": 1.4,
         "elo_local": 1644,
         "elo_visitante": 1512,
-        "saque_local": 64.9,
-        "saque_visitante": 61.1,
-        "set_local": 85.7,
-        "set_visitante": 62.2,
+        "saque_local": 64.5,
+        "saque_visitante": 61.5,
+        "set_local": 83.8,
+        "set_visitante": 65.4,
         "sets": {
-          "2": 52.0,
-          "3": 48.0
+          "2": 50.8,
+          "3": 49.1
         }
       }
     },
@@ -2772,7 +2772,7 @@
       "hora_utc": "2027-01-02T04:30Z",
       "utcDate": "2027-01-02T04:30Z",
       "timestamp_ms": 1798864200000,
-      "minutos_restantes": 359,
+      "minutos_restantes": 350,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2817,19 +2817,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 31.3,
-        "prob_visitante": 68.7,
-        "juegos": 25.0,
-        "dif_juegos": -1.9,
+        "prob_local": 34.9,
+        "prob_visitante": 65.1,
+        "juegos": 25.2,
+        "dif_juegos": -1.5,
         "elo_local": 1432,
         "elo_visitante": 1572,
-        "saque_local": 61.0,
-        "saque_visitante": 65.0,
-        "set_local": 61.1,
-        "set_visitante": 85.8,
+        "saque_local": 61.4,
+        "saque_visitante": 64.6,
+        "set_local": 64.7,
+        "set_visitante": 84.2,
         "sets": {
-          "2": 53.0,
-          "3": 46.9
+          "2": 51.1,
+          "3": 48.9
         }
       }
     },
@@ -2852,7 +2852,7 @@
       "hora_utc": "2027-01-02T04:30Z",
       "utcDate": "2027-01-02T04:30Z",
       "timestamp_ms": 1798864200000,
-      "minutos_restantes": 359,
+      "minutos_restantes": 350,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2917,7 +2917,7 @@
       "hora_utc": "2027-01-02T04:30Z",
       "utcDate": "2027-01-02T04:30Z",
       "timestamp_ms": 1798864200000,
-      "minutos_restantes": 359,
+      "minutos_restantes": 350,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -2982,7 +2982,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3047,7 +3047,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3112,7 +3112,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3177,7 +3177,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3242,7 +3242,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3307,7 +3307,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3372,15 +3372,15 @@
       "hora_utc": "2027-01-01T22:05Z",
       "utcDate": "2027-01-01T22:05Z",
       "timestamp_ms": 1798841100000,
-      "minutos_restantes": -26,
+      "minutos_restantes": -35,
       "estado": "IN_PLAY",
       "minuto_juego": "1st",
-      "marcador": "1-3",
+      "marcador": "3-3",
       "goles_local": 0,
-      "goles_visitante": 1,
+      "goles_visitante": 0,
       "sets": [
         [
-          1,
+          3,
           3
         ]
       ],
@@ -3460,16 +3460,20 @@
       "hora_utc": "2027-01-01T22:05Z",
       "utcDate": "2027-01-01T22:05Z",
       "timestamp_ms": 1798841100000,
-      "minutos_restantes": -26,
+      "minutos_restantes": -35,
       "estado": "IN_PLAY",
-      "minuto_juego": "1st",
-      "marcador": "1-5",
-      "goles_local": 0,
+      "minuto_juego": "2nd",
+      "marcador": "1-6 1-0",
+      "goles_local": 1,
       "goles_visitante": 1,
       "sets": [
         [
           1,
-          5
+          6
+        ],
+        [
+          1,
+          0
         ]
       ],
       "retirada": false,
@@ -3548,15 +3552,15 @@
       "hora_utc": "2027-01-01T22:05Z",
       "utcDate": "2027-01-01T22:05Z",
       "timestamp_ms": 1798841100000,
-      "minutos_restantes": -26,
+      "minutos_restantes": -35,
       "estado": "IN_PLAY",
       "minuto_juego": "1st",
-      "marcador": "2-2",
-      "goles_local": 0,
+      "marcador": "3-2",
+      "goles_local": 1,
       "goles_visitante": 0,
       "sets": [
         [
-          2,
+          3,
           2
         ]
       ],
@@ -3618,7 +3622,7 @@
       "hora_utc": "2027-01-01T23:30Z",
       "utcDate": "2027-01-01T23:30Z",
       "timestamp_ms": 1798846200000,
-      "minutos_restantes": 59,
+      "minutos_restantes": 50,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3666,19 +3670,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 44.9,
-        "prob_visitante": 55.1,
-        "juegos": 24.5,
-        "dif_juegos": -0.6,
+        "prob_local": 45.9,
+        "prob_visitante": 54.1,
+        "juegos": 24.4,
+        "dif_juegos": -0.5,
         "elo_local": 1566,
         "elo_visitante": 1603,
-        "saque_local": 55.0,
-        "saque_visitante": 56.0,
-        "set_local": 72.2,
-        "set_visitante": 78.8,
+        "saque_local": 55.1,
+        "saque_visitante": 55.9,
+        "set_local": 72.8,
+        "set_visitante": 77.8,
         "sets": {
-          "2": 49.1,
-          "3": 50.9
+          "2": 49.3,
+          "3": 50.7
         }
       }
     },
@@ -3701,7 +3705,7 @@
       "hora_utc": "2027-01-01T23:30Z",
       "utcDate": "2027-01-01T23:30Z",
       "timestamp_ms": 1798846200000,
-      "minutos_restantes": 59,
+      "minutos_restantes": 50,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3746,19 +3750,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 65.2,
-        "prob_visitante": 34.8,
-        "juegos": 24.2,
-        "dif_juegos": 1.7,
+        "prob_local": 62.3,
+        "prob_visitante": 37.7,
+        "juegos": 24.3,
+        "dif_juegos": 1.4,
         "elo_local": 1629,
         "elo_visitante": 1524,
-        "saque_local": 56.9,
-        "saque_visitante": 54.1,
-        "set_local": 84.5,
-        "set_visitante": 64.2,
+        "saque_local": 56.6,
+        "saque_visitante": 54.4,
+        "set_local": 83.0,
+        "set_visitante": 66.5,
         "sets": {
-          "2": 51.3,
-          "3": 48.7
+          "2": 50.5,
+          "3": 49.5
         }
       }
     },
@@ -3781,7 +3785,7 @@
       "hora_utc": "2027-01-01T23:30Z",
       "utcDate": "2027-01-01T23:30Z",
       "timestamp_ms": 1798846200000,
-      "minutos_restantes": 59,
+      "minutos_restantes": 50,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3829,19 +3833,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 58.5,
-        "prob_visitante": 41.5,
-        "juegos": 24.3,
-        "dif_juegos": 1.0,
+        "prob_local": 57.0,
+        "prob_visitante": 43.0,
+        "juegos": 24.4,
+        "dif_juegos": 0.8,
         "elo_local": 1615,
         "elo_visitante": 1551,
-        "saque_local": 56.4,
-        "saque_visitante": 54.6,
-        "set_local": 80.4,
-        "set_visitante": 69.1,
+        "saque_local": 56.2,
+        "saque_visitante": 54.8,
+        "set_local": 79.4,
+        "set_visitante": 70.3,
         "sets": {
-          "2": 50.5,
-          "3": 49.5
+          "2": 50.3,
+          "3": 49.7
         }
       }
     },
@@ -3864,7 +3868,7 @@
       "hora_utc": "2027-01-02T01:00Z",
       "utcDate": "2027-01-02T01:00Z",
       "timestamp_ms": 1798851600000,
-      "minutos_restantes": 149,
+      "minutos_restantes": 140,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -3909,19 +3913,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 55.9,
-        "prob_visitante": 44.1,
-        "juegos": 24.3,
-        "dif_juegos": 0.6,
+        "prob_local": 54.6,
+        "prob_visitante": 45.4,
+        "juegos": 24.4,
+        "dif_juegos": 0.5,
         "elo_local": 1655,
         "elo_visitante": 1615,
-        "saque_local": 56.0,
-        "saque_visitante": 55.0,
-        "set_local": 78.5,
-        "set_visitante": 70.6,
+        "saque_local": 55.9,
+        "saque_visitante": 55.1,
+        "set_local": 78.1,
+        "set_visitante": 71.7,
         "sets": {
-          "2": 50.9,
-          "3": 49.1
+          "2": 50.2,
+          "3": 49.8
         }
       }
     },
@@ -3944,7 +3948,7 @@
       "hora_utc": "2027-01-02T01:00Z",
       "utcDate": "2027-01-02T01:00Z",
       "timestamp_ms": 1798851600000,
-      "minutos_restantes": 149,
+      "minutos_restantes": 140,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4009,7 +4013,7 @@
       "hora_utc": "2027-01-02T01:00Z",
       "utcDate": "2027-01-02T01:00Z",
       "timestamp_ms": 1798851600000,
-      "minutos_restantes": 149,
+      "minutos_restantes": 140,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4074,7 +4078,7 @@
       "hora_utc": "2027-01-02T02:30Z",
       "utcDate": "2027-01-02T02:30Z",
       "timestamp_ms": 1798857000000,
-      "minutos_restantes": 239,
+      "minutos_restantes": 230,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4119,19 +4123,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 56.5,
-        "prob_visitante": 43.5,
+        "prob_local": 54.9,
+        "prob_visitante": 45.1,
         "juegos": 24.3,
-        "dif_juegos": 0.7,
+        "dif_juegos": 0.6,
         "elo_local": 1609,
         "elo_visitante": 1565,
-        "saque_local": 56.1,
-        "saque_visitante": 54.9,
-        "set_local": 78.8,
-        "set_visitante": 70.2,
+        "saque_local": 56.0,
+        "saque_visitante": 55.0,
+        "set_local": 77.9,
+        "set_visitante": 71.5,
         "sets": {
-          "2": 51.0,
-          "3": 49.0
+          "2": 50.6,
+          "3": 49.4
         }
       }
     },
@@ -4154,7 +4158,7 @@
       "hora_utc": "2027-01-02T02:30Z",
       "utcDate": "2027-01-02T02:30Z",
       "timestamp_ms": 1798857000000,
-      "minutos_restantes": 239,
+      "minutos_restantes": 230,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4219,7 +4223,7 @@
       "hora_utc": "2027-01-02T02:30Z",
       "utcDate": "2027-01-02T02:30Z",
       "timestamp_ms": 1798857000000,
-      "minutos_restantes": 239,
+      "minutos_restantes": 230,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4264,19 +4268,19 @@
         "real": true
       },
       "prevision": {
-        "prob_local": 67.3,
-        "prob_visitante": 32.7,
-        "juegos": 24.0,
-        "dif_juegos": 1.9,
+        "prob_local": 63.1,
+        "prob_visitante": 36.9,
+        "juegos": 24.2,
+        "dif_juegos": 1.5,
         "elo_local": 1504,
         "elo_visitante": 1382,
-        "saque_local": 57.2,
-        "saque_visitante": 53.8,
-        "set_local": 85.0,
-        "set_visitante": 62.3,
+        "saque_local": 56.8,
+        "saque_visitante": 54.2,
+        "set_local": 83.5,
+        "set_visitante": 64.6,
         "sets": {
-          "2": 52.6,
-          "3": 47.4
+          "2": 51.8,
+          "3": 48.2
         }
       }
     },
@@ -4299,7 +4303,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4364,7 +4368,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4429,7 +4433,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4494,7 +4498,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4559,7 +4563,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -4624,7 +4628,7 @@
       "hora_utc": "2027-01-03T05:00Z",
       "utcDate": "2027-01-03T05:00Z",
       "timestamp_ms": 1798952400000,
-      "minutos_restantes": 1829,
+      "minutos_restantes": 1820,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -9315,7 +9319,7 @@
       "es_ht": false,
       "es_semana_actual": true,
       "estado_partido": "IN_PLAY",
-      "marcador": "1-3",
+      "marcador": "3-3",
       "marcador_final": null,
       "finalizado": false,
       "acertado": null,
